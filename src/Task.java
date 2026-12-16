@@ -1,9 +1,7 @@
 public class Task implements Comparable<Task>{
     private String description;
-
     private int priority;
-
-    private DueDate deadline:
+    private DueDate deadline;
 
     public Task(String description, int priority, int month, int day, int year){
 
@@ -33,5 +31,16 @@ public class Task implements Comparable<Task>{
 
     }
 }
+/*
+Notes:
+A task is greater based on its priority. In the event that two Tasks have the same priority, use the deadlines to compare them.
 
+toString will result in
+TaskName: priority
+Due: deadline
+
+
+Major: 300
+Due: 12/16/2026
+*/
 
