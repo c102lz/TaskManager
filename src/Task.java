@@ -6,7 +6,7 @@ public class Task implements Comparable<Task>{
     public Task(String description, int priority, int month, int day, int year){
         this.description = description;
         this.priority = priority;
-        this.deadline = month;
+        this.deadline = new DueDate(month, day, year);
     }
 
     public void extend(int days){
@@ -26,11 +26,15 @@ public class Task implements Comparable<Task>{
     }
 
     public int compareTo(Task other){
-
+        if(priority != other.priority){
+            return int.compare(priority, other.priority);
+        }
+        return deadline.compareTo(other.deadline);
     }
 
     public String toString(){
-
+        return description + ": " + priority;
+        "\nDue: " + deadline;
     }
 }
 /*

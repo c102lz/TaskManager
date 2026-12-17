@@ -13,7 +13,7 @@ public class DueDate implements Comparable<DueDate> {
         while(days > 0) {
             int maxDays = 31;
             if (month == 4 || month == 6 || month == 9 || month == 11) {
-                int maxDays = 30;
+                maxDays = 30;
             }
             if (month == 2) {
                 if (year % 400 == 0 || (year % 4 == 0 && year % 100 != 0)) {
@@ -40,7 +40,7 @@ public class DueDate implements Comparable<DueDate> {
             day--;
             days--;
             if(day < 1){
-                month = 1;
+                month--;
             }
             if(month < 1){
                 month = 12;
@@ -61,11 +61,13 @@ public class DueDate implements Comparable<DueDate> {
     }
 
     public String toString(){
-
+        return month + "/" + day + "/" + year;
     }
 
     public int compareTo(DueDate other){
+        if(year!= other.year){
 
+        }
     }
 }
 /*

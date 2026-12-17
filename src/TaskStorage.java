@@ -7,7 +7,6 @@ public class TaskStorage {
     }
 
     public void addTask(String description, int priority, int month, int day, int year){
-        DueDate date = new DueDate(month, day, year);
         Task task = new Task(description, priority, month, day, year);
         addSorted(task);
     }
@@ -37,6 +36,7 @@ public class TaskStorage {
         if(index >= 0 && index < taskList.size()){
             Task task = taskList.remove(index);
             task.extend(days);
+            addSorted(task);
         }
     }
 
