@@ -36,8 +36,7 @@ public class Task implements Comparable<Task>{
     }
 
     public String toString(){
-        return description + ": " + priority;
-        "\nDue: " + deadline;
+        return description + ": " + priority + "\nDue: " + deadline;
     }
 }
 /*
