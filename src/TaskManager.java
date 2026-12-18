@@ -16,6 +16,7 @@ public class TaskManager {
             System.out.println("4.) Move due date up");
             System.out.println("5.) Remove an item");
             System.out.println("6.) Toggle show all");
+            System.out.println("7.) rilind");
             System.out.println("Enter your choice below! (just type a number.)");
             int option = input.nextInt();
             input.nextLine();
@@ -32,34 +33,47 @@ public class TaskManager {
                 int priority = input.nextInt();
                 storage.addTask(description, priority, month, day, year);
             }
-            if(option == 2){
+            else if(option == 2){
                 System.out.println("Index: ");
                 int index = input.nextInt();
                 System.out.println("New priority: ");
                 int priority = input.nextInt();
                 storage.editTaskPriority(index, priority);
             }
-            if(option == 3){
+            else if(option == 3){
                 System.out.println("Index: ");
                 int index = input.nextInt();
                 System.out.println("Days to extend: ");
                 int days = input.nextInt();
                 storage.extendTaskDeadline(index, days);
             }
-            if(option == 4){
+            else if(option == 4){
                 System.out.println("Index: ");
                 int index = input.nextInt();
                 System.out.println("Days to move: ");
                 int days = input.nextInt();
                 storage.removeTimeTask(index, days);
             }
-            if(option == 5){
+            else if(option == 5){
                 System.out.println("Index: ");
                 int index = input.nextInt();
                 storage.removeTask(index);
             }
-            if(option == 6){
+            else if(option == 6){
                 showAll = !showAll;
+            }
+            else if(option == 7){
+                System.out.println("rilind");
+                System.out.println("rilind");
+                System.out.println("rilind");
+                System.out.println("rilind");
+                System.out.println("rilind");
+                System.out.println("rilind");
+                System.out.println("rilind");
+                System.out.println("rilind");
+                System.out.println("rilind");
+                System.out.println("rilind");
+                System.out.println("rilind");
             }
         }
     }
