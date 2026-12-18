@@ -65,9 +65,25 @@ public class DueDate implements Comparable<DueDate> {
     }
 
     public int compareTo(DueDate other){
-        if(year!= other.year){
-
+        if(year > other.year){
+            return -1;
         }
+        if(year < other.year){
+            return 1;
+        }
+        if(month > other.month){
+            return -1;
+        }
+        if(month < other.month){
+            return 1;
+        }
+        if(day > other.day){
+            return -1;
+        }
+        if(day < other.day){
+            return 1;
+        }
+        return 0;
     }
 }
 /*
